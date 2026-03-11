@@ -26,6 +26,7 @@ class MyApp extends StatelessWidget {
         ),
       ],
       child: MaterialApp(
+        debugShowCheckedModeBanner: false,
         title: AppConstants.appName,
         theme: AppTheme.mainTheme,
         onGenerateRoute: AppRouter.onGenerateRoute,

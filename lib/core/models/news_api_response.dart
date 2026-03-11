@@ -1,4 +1,3 @@
-import 'package:hive/hive.dart';
 import 'package:news_app/core/models/article_model.dart';
 
 class NewsApiResponse {
